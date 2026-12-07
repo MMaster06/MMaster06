@@ -1,7 +1,7 @@
 <!-- Reemplaza TU_USUARIO por tu usuario de GitHub en todo el archivo -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=200&section=header&text=Jefe&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Software&descAlignY=58&descSize=22" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=200&section=header&text=Jefe&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Sistemas (en proceso)&descAlignY=58&descSize=22" alt="Banner" />
 </p>
 
 <h2 align="center"> Sebastian M </h2>
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Jefe-Software%20Engineer-3b82f6?style=for-the-badge" />
   <img src="https://komarev.com/ghpvc/?username=MMaster06&label=Visitas&color=0e75b6&style=for-the-badge" />
   <a href="https://github.com/MMaster06?tab=followers">
-    <img src="https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/github/followers/MMaster06?style=for-the-badge&logo=github" />
   </a>
 </p>
 
