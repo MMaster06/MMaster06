@@ -1,13 +1,13 @@
-<!-- Reemplaza TU_USUARIO por tu usuario de GitHub en todo el archivo -->
+<!-- Reemplaza TU_USUARIO por tu usuario de GitHub y TU NOMBRE por tu nombre en todo el archivo -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=200&section=header&text=Jefe&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Sistemas (en proceso)&descAlignY=58&descSize=22" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=200&section=header&text=Sebastian%20M&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Sistemas%20en%20proceso&descAlignY=58&descSize=22" alt="Banner" />
 </p>
 
-<h2 align="center"> Sebastian M </h2>
+<h2 align="center"> Sebastian M</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Jefe-Software%20Engineer-3b82f6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SEBASTIAN%20M-Ingeniero%20de%20Sistemas%20en%20proceso-3b82f6?style=for-the-badge" />
   <img src="https://komarev.com/ghpvc/?username=MMaster06&label=Visitas&color=0e75b6&style=for-the-badge" />
   <a href="https://github.com/MMaster06?tab=followers">
     <img src="https://img.shields.io/github/followers/MMaster06?style=for-the-badge&logo=github" />
@@ -18,8 +18,8 @@
 
 ## 🚀 Sobre mí
 
-- 🎓 Estudiante de ingeniería en la **Universidad Santiago de Cali**, Colombia 🇨🇴
-- 💻 Soy desarrollador de software en formación
+- 🎓 Ingeniero de sistemas en proceso en la **Universidad Santiago de Cali**, Colombia 🇨🇴
+- 💻 Apasionado por el desarrollo de software
 - 🌱 Actualmente aprendiendo: **Ingeniería de Software, arquitectura y buenas prácticas**
 - 🔭 Trabajando en: **[nombre de tu proyecto]**
 - 🌐 Visita mi web: [tusitio.dev](https://tusitio.dev)
@@ -64,7 +64,7 @@
 ## 🔗 Redes
 
 <p align="center">
-  <a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/MMaster06"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:tu-correo@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
