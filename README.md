@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=200&section=header&text=Sebastian%20M&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Sistemas%20en%20proceso&descAlignY=58&descSize=22" alt="Banner" />
 </p>
 
-<h2 align="center"> Sebastian M</h2>
+<h2 align="center"> ...</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SEBASTIAN%20M-Ingeniero%20de%20Sistemas%20en%20proceso-3b82f6?style=for-the-badge" />
@@ -18,10 +18,10 @@
 
 ## 🚀 Sobre mí
 
-- 🎓 Ingeniero de sistemas en proceso en la **Universidad Santiago de Cali**, Colombia 🇨🇴
+- 🎓 Ingeniero de sistemas en proceso en la **Universidad Santiago de Cali**, Colombia
 - 💻 Apasionado por el desarrollo de software
 - 🌱 Actualmente aprendiendo: **Ingeniería de Sistemas, arquitectura y buenas prácticas**
-- 🔭 Trabajando en: **[nombre de tu proyecto]**
+- 🔭 Trabajando en: **[]**
 - 📫 Contáctame: [tu-correo@gmail.com](mailto:tu-correo@gmail.com)
 
 ---
