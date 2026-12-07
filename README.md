@@ -20,9 +20,8 @@
 
 - 🎓 Ingeniero de sistemas en proceso en la **Universidad Santiago de Cali**, Colombia 🇨🇴
 - 💻 Apasionado por el desarrollo de software
-- 🌱 Actualmente aprendiendo: **Ingeniería de Software, arquitectura y buenas prácticas**
+- 🌱 Actualmente aprendiendo: **Ingeniería de Sistemas, arquitectura y buenas prácticas**
 - 🔭 Trabajando en: **[nombre de tu proyecto]**
-- 🌐 Visita mi web: [tusitio.dev](https://tusitio.dev)
 - 📫 Contáctame: [tu-correo@gmail.com](mailto:tu-correo@gmail.com)
 
 ---
