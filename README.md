@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Jefe-Software%20Engineer-3b82f6?style=for-the-badge" />
   <img src="https://komarev.com/ghpvc/?username=MMaster06&label=Visitas&color=0e75b6&style=for-the-badge" />
-  <a href="https://github.com/TU_USUARIO?tab=followers">
+  <a href="https://github.com/MMaster06?tab=followers">
     <img src="https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&logo=github" />
   </a>
 </p>
