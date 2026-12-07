@@ -4,11 +4,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=200&section=header&text=Jefe&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Software&descAlignY=58&descSize=22" alt="Banner" />
 </p>
 
-<h2 align="center">👋 ¡Hola, soy Jefe!</h2>
+<h2 align="center"> Sebastian M </h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Jefe-Software%20Engineer-3b82f6?style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas&color=0e75b6&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=MMaster06&label=Visitas&color=0e75b6&style=for-the-badge" />
   <a href="https://github.com/TU_USUARIO?tab=followers">
     <img src="https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&logo=github" />
   </a>
@@ -47,16 +47,16 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MMaster06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MMaster06&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=MMaster06&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MMaster06&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 
 ---
